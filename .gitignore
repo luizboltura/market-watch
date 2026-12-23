@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Java
+target/
+*.jar
+*.war
+.mvn/
+mvnw
+mvnw.cmd
+
+# Docker / K8S locais
+*.log
+.env
+.env.*
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Sistema
+.DS_Store
+
+#Anotações
+passos.txt
+teste.yaml.txt
+dicas.txt
